@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -18,10 +20,17 @@
   padding: 0;
 }
 
+svg {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
 body {
   font-family: 'Inter', system-ui, sans-serif;
-  background-color: #0B0E14;
-  color: #F2F3F7;
+  background-color: #0B0D11;
+  color: #ECECEC;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -72,4 +81,12 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.heading-font {
+  font-family: 'Outfit', sans-serif;
 }

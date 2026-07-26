@@ -1,0 +1,59 @@
+INNOVIAST Internship Program — Company Policy Document
+
+1. WORKING HOURS AND ATTENDANCE
+
+All interns are expected to maintain regular working hours from 9:00 AM to 5:00 PM, Monday through Friday. Remote work is permitted with prior approval from the assigned mentor. Attendance is tracked through the company's internal time-tracking system. Interns must log their hours daily and submit weekly timesheets by Friday 6:00 PM.
+
+2. CODE OF CONDUCT
+
+Interns are expected to maintain professional behavior at all times. This includes respectful communication with team members, adherence to company dress code during in-person meetings, and compliance with all company policies. Harassment, discrimination, or any form of misconduct will not be tolerated and may result in immediate termination of the internship.
+
+3. INTELLECTUAL PROPERTY
+
+All work produced during the internship, including code, documentation, designs, and research, is the intellectual property of INNOVIAST. Interns may not use, distribute, or claim ownership of any work produced during the internship without explicit written permission from the company.
+
+4. CONFIDENTIALITY
+
+Interns must maintain strict confidentiality regarding all company information, including but not limited to: client data, proprietary technology, business strategies, financial information, and internal communications. This obligation extends beyond the duration of the internship.
+
+5. EVALUATION CRITERIA
+
+Intern performance is evaluated based on the following criteria:
+- Functionality (30%): Does the delivered product work as specified?
+- UI/UX (20%): Is the user interface intuitive, accessible, and visually appealing?
+- Code Structure (15%): Is the code well-organized, documented, and maintainable?
+- GitHub Management (10%): Is version control used effectively with meaningful commits?
+- Creativity (10%): Does the solution demonstrate innovative thinking?
+- Presentation (10%): Can the intern effectively communicate their work?
+- Consistency (5%): Has the intern maintained steady progress throughout?
+
+6. SUBMISSION REQUIREMENTS
+
+Each weekly assignment must include:
+- A working deployed application with a public URL
+- Complete source code in a GitHub repository
+- README.md with setup instructions and feature documentation
+- AI_USAGE.md documenting any AI tool assistance
+- Demo video (1-2 minutes) showing key functionality
+- At least 3-5 screenshots of the application
+
+7. TECHNOLOGY STACK GUIDELINES
+
+Interns are encouraged to use modern, well-supported technologies. For AI Chatbot Track (Track 03), the recommended stack includes:
+- Backend: Python with FastAPI or Flask
+- Frontend: React, Vue, or Angular
+- Database: SQLite for development, PostgreSQL for production
+- AI/ML: Hugging Face models, OpenAI API, or Groq API
+- Version Control: Git with GitHub
+
+8. MENTORSHIP
+
+Each intern is assigned a dedicated mentor who provides guidance, code reviews, and feedback. Mentors are available during working hours and can be reached via the company's communication channels. Weekly one-on-one meetings are scheduled to discuss progress, challenges, and learning objectives.
+
+9. LEAVE POLICY
+
+Interns are entitled to 2 personal days per month, subject to prior approval. Medical leave requires a doctor's note for absences exceeding one day. All leave requests must be submitted at least 24 hours in advance through the company's leave management system.
+
+10. TERMINATION
+
+The internship may be terminated by either party with one week's written notice. Grounds for immediate termination include: violation of the code of conduct, breach of confidentiality, plagiarism, or failure to meet minimum performance standards for two consecutive weeks.
