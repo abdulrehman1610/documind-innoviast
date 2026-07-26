@@ -47,3 +47,8 @@ desktop.ini
 # ===== Build =====
 frontend/dist/
 *.log
+
+# ===== Ignored Project Media & Internal Artifacts =====
+Objects/
+Blueprint/
+*.mp4
